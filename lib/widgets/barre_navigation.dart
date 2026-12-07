@@ -2,20 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../theme/app_colors.dart';
 
-/// Barre de navigation inférieure flottante de la boutique.
-///
-/// Reproduit la maquette :
-///  - barre **blanche flottante** (coins supérieurs arrondis, ombre douce),
-///  - 4 items de navigation (Accueil, Favoris, Articles, Plus) répartis autour
-///    d'un espace central,
-///  - un **bouton central rouge en saillie** (au-dessus de la barre) : action
-///    "panier", qui porte un **badge compteur** quand le panier n'est pas vide.
-///
-/// L'item actif (Articles par défaut) est en rouge.
-///
-/// Construit avec un [Stack] : la barre en fond et le bouton central positionné
-/// en surplomb (`top` négatif) — effet "en saillie" de la maquette.
-///
+
 /// **Stateless** : reçoit `compteurPanier` et `onItemTapped` (étape E). L'état
 /// du panier vit dans l'écran [StatefulWidget].
 class BarreNavigation extends StatelessWidget {

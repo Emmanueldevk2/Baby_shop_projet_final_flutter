@@ -3,10 +3,6 @@ import 'package:flutter/material.dart';
 import 'screens/boutique_screen.dart';
 import 'theme/app_theme.dart';
 
-/// Point d'entrée de l'application Baby Shop.
-///
-/// Projet final — Formation Flutter & Dart (Qavaa Innovate).
-/// Boutique e-commerce d'articles de Noël pour bébé.
 void main() {
   runApp(const BabyShopApp());
 }

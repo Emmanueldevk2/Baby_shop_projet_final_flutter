@@ -9,7 +9,6 @@ import '../widgets/liste_produits.dart';
 
 /// Écran principal de la boutique Baby Shop.
 ///
-/// === ÉTAPE E — Interactions & état ===
 /// Seul [StatefulWidget] de l'app : il gère quatre états interactifs :
 ///  - **favoris** : ensemble d'identifiants, basculés au tap sur le cœur ;
 ///  - **panier** : compteur incrémenté au tap sur une carte ;

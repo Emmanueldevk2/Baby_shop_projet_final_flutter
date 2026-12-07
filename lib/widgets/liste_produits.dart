@@ -6,7 +6,6 @@ import 'produit_card.dart';
 
 /// Zone d'affichage des produits, **responsive**.
 ///
-/// Exigence étape D : adapter l'affichage à la largeur de l'écran via un
 /// [LayoutBuilder].
 ///  - largeur disponible < [AppSpacing.seuil2Colonnes] (téléphone portrait) :
 ///    **1 colonne** sous forme de [ListView.separated] (fidèle à la maquette),
